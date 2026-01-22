@@ -1,0 +1,29 @@
+{
+  "name": "puppeteer-azure-function",
+  "version": "1.0.0",
+  "description": "Azure Function with Puppeteer for web scraping",
+  "main": "dist/src/functions/*.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rimraf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start",
+    "test": "echo \"No tests yet...\""
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0",
+    "@sparticuz/chromium": "^143.0.4",
+    "puppeteer-core": "^24.35.0"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.35.0",
+    "@types/node": "^20.0.0",
+    "azure-functions-core-tools": "^4.x",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
